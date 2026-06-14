@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music World</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+        body{
+            background:linear-gradient(135deg,#141e30,#243b55);
+            color:white;
+        }
+        header{
+            text-align:center;
+            padding:40px;
+        }
+
+        header h1{
+            font-size:50px;
+            color:#00ffd5;
+            text-shadow:0px 0px 15px cyan;
+        }
+
+        header p{
+            margin-top:10px;
+            font-size:20px;
+            color:lightgray;
+        }
+
+        section{
+            padding:40px;
+        }
+
+        h2{
+            text-align:center;
+            margin-bottom:20px;
+            color:#00ffd5;
+            font-size:32px;
+        }
+
+        .about{
+            width:80%;
+            margin:auto;
+            text-align:center;
+            line-height:1.8;
+            font-size:18px;
+        }
+
+        .artist-container{
+            display:flex;
+            justify-content:center;
+            flex-wrap:wrap;
+            gap:30px;
+        }
+
+        figure{
+            background:white;
+            color:black;
+            padding:15px;
+            border-radius:20px;
+            transition:0.5s;
+            text-align:center;
+            width:220px;
+            box-shadow:0px 0px 15px black;
+        }
+
+        figure:hover{
+            transform:translateY(-10px) scale(1.05);
+        }
+
+        figure img{
+            width:100%;
+            height:220px;
+            border-radius:15px;
+        }
+
+        figcaption{
+            margin-top:10px;
+            font-weight:bold;
+            font-size:18px;
+        }
+
+        .genre-box{
+            display:flex;
+            justify-content:center;
+            flex-wrap:wrap;
+            gap:20px;
+        }
+
+        .genre{
+            background:#3dbfa9;
+            color:black;
+            padding:15px 25px;
+            border-radius:30px;
+            font-weight:bold;
+            transition:0.5s;
+        }
+
+        .genre:hover{
+            background:white;
+           transform: translate(50px,20px);
+        }
+
+        table{
+            margin:auto;
+            border-collapse:collapse;
+            width:70%;
+            background:white;
+            color:black;
+            overflow:hidden;
+            border-radius:15px;
+        }
+
+        th{
+            background:#00ffd5;
+            color:black;
+        }
+
+        th,td{
+            padding:15px;
+            text-align:center;
+        }
+
+        tr:hover{
+            background:#dff;
+        }
+
+        audio{
+            display:block;
+            margin:auto;
+            width:300px;
+        }
+
+        form{
+            width:350px;
+            margin:auto;
+            background:white;
+            color:black;
+            padding:25px;
+            border-radius:20px;
+            box-shadow:0px 0px 20px black;
+        }
+
+        form input,
+        form select,
+        form textarea{
+            width:100%;
+            padding:10px;
+            margin-top:8px;
+            margin-bottom:15px;
+            border-radius:10px;
+            border:1px solid gray;
+        }
+
+        form button{
+            width:100%;
+            padding:12px;
+            background:#00ffd5;
+            border:none;
+            border-radius:10px;
+            font-size:18px;
+            cursor:pointer;
+            transition:0.4s;
+        }
+
+        form button:hover{
+            background:#141e30;
+            color:white;
+        }
+
+        footer{
+            text-align:center;
+            background:black;
+            padding:25px;
+            margin-top:40px;
+        }
+
+        footer h3{
+            color:#00ffd5;
+            margin-bottom:10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>🎵 MUSIC WORLD 🎵</h1>
+        <p>"Where words fail, music speaks"</p>
+    </header>
+
+    <section>
+        <h2>About Music</h2>
+
+        <p class="about">
+            Music connects emotions, memories, and people together.
+            It gives peace, energy, happiness, and inspiration.
+            Every culture in the world celebrates music in its own beautiful way.
+        </p>
+    </section>
+
+    <section>
+        <h2>Popular Artists</h2>
+
+        <div class="artist-container">
+
+            <figure>
+                <img src="ani.jpg">
+                <figcaption>Anirudh</figcaption>
+            </figure>
+
+            <figure>
+                <img src="sid.jpg">
+                <figcaption>Sid Sriram</figcaption>
+            </figure>
+
+            <figure>
+                <img src="ar.jpg">
+                <figcaption>A. R. Rahman</figcaption>
+            </figure>
+
+            <figure>
+                <img src="shreya.jpg">
+                <figcaption>Shreya Ghoshal</figcaption>
+            </figure>
+
+        </div>
+    </section>
+
+    <section>
+        <h2>Music Genres</h2>
+
+        <div class="genre-box">
+            <div class="genre">Melody</div>
+            <div class="genre">Pop</div>
+            <div class="genre">Hip Hop</div>
+            <div class="genre">Rock</div>
+            <div class="genre">Classical</div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Music Collection</h2>
+
+        <table border="1">
+
+            <tr>
+                <th>Song</th>
+                <th>Singer</th>
+                <th>Year</th>
+            </tr>
+
+            <tr>
+                <td>Kadhaipoma</td>
+                <td>SidSriram</td>
+                <td>2022</td>
+            </tr>
+
+            <tr>
+                <td>Munbe Vaa</td>
+                <td>A. R. Rahman</td>
+                <td>2006</td>
+            </tr>
+
+            <tr>
+                <td>Adiye</td>
+                <td>Sid Sriram</td>
+                <td>2023</td>
+            </tr>
+
+        </table>
+    </section>
+
+    <section>
+        <h2>🎶 Listen Music 🎶</h2>
+
+        <audio controls>
+            <source src="music.mp3">
+        </audio>
+    </section>
+
+    <section>
+        <h2>🎤 Join Music Club 🎤</h2>
+
+        <form id="musicForm">
+
+            <label>Name</label>
+            <input type="text" placeholder="Enter your name">
+
+            <label>Email</label>
+            <input type="email" placeholder="Enter your email">
+
+            <label>Favorite Genre</label>
+
+            <select>
+                <option>Melody</option>
+                <option>Pop</option>
+                <option>Hip Hop</option>
+                <option>Rock</option>
+            </select>
+
+            <label>Why do you love music?</label>
+
+            <textarea rows="4"></textarea>
+
+            <button type="submit">Join Now</button>
+
+        </form>
+    </section>
+
+    <footer>
+
+        <h3>🎧 Feel The Music 🎧</h3>
+
+        <p>Music is the heartbeat of life</p>
+
+        <br>
+
+        <p>✨ Thanks for visiting Music World ✨</p>
+
+    </footer>
+
+    <script>
+
+        alert("🎵 Welcome To Music World 🎵");
+
+        let artists = document.querySelectorAll("figure");
+
+        artists.forEach(function(card){
+
+            card.addEventListener("click", function(){
+
+                card.style.transform = "rotate(3deg) scale(1.08)";
+
+                setTimeout(function(){
+
+                    card.style.transform = "translateY(-10px) scale(1.05)";
+
+                },300);
+
+            });
+
+        });
+
+        document.getElementById("musicForm")
+        .addEventListener("submit", function(){
+
+            alert("🎤 Successfully Joined Music Club!");
+
+        });
+
+    </script>
+
+</body>
+</html>
